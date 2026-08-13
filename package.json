@@ -1,0 +1,19 @@
+{
+  "name": "backend-coding-test-graphql-api",
+  "version": "1.0.0",
+  "description": "GraphQL API Server (Apollo Server) backed by JSON datasources with Bearer token authentication",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.5.1",
+    "dotenv": "^17.4.2",
+    "graphql": "^16.11.0"
+  }
+}
